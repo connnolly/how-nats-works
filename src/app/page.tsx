@@ -48,7 +48,7 @@ export default function Home() {
         <section>
           <SectionHeader number="00" title="How NATS Works" id="intro" />
           <p className="mt-4 text-white text-lg">
-            The connective tissue for distributed systems.
+            The real-time communication fabric for distributed applications
           </p>
           <p className="mt-6 text-gray-500">
             Building distributed systems usually means assembling a stack:

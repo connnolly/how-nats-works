@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  --background: #000000;
+  --foreground: #aaaaaa;
+  --surface: #0a0a0a;
+  --accent-green: #4ade80;
+  --accent-green-fg: #4ade80;
+  --accent-green-bg: rgba(74, 222, 128, 0.08);
+  --accent-green-border: rgba(74, 222, 128, 0.25);
+  --accent-blue: #60a5fa;
+  --accent-blue-fg: #60a5fa;
+  --accent-blue-bg: rgba(96, 165, 250, 0.08);
+  --accent-blue-border: rgba(96, 165, 250, 0.25);
+  --accent-yellow: #fbbf24;
+  --accent-yellow-fg: #fbbf24;
+  --accent-yellow-bg: rgba(251, 191, 36, 0.08);
+  --accent-yellow-border: rgba(251, 191, 36, 0.25);
+  --accent-purple: #a78bfa;
+  --accent-purple-fg: #a78bfa;
+  --accent-purple-bg: rgba(167, 139, 250, 0.08);
+  --accent-purple-border: rgba(167, 139, 250, 0.25);
+  --accent-pink: #f472b6;
+  --accent-pink-fg: #f472b6;
+  --accent-pink-bg: rgba(244, 114, 182, 0.08);
+  --accent-pink-border: rgba(244, 114, 182, 0.25);
+  --terminal-bg: #1a1a1a;
+  --border-color: #333333;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-accent-green: var(--accent-green);
+  --color-accent-green-fg: var(--accent-green-fg);
+  --color-accent-green-bg: var(--accent-green-bg);
+  --color-accent-green-border: var(--accent-green-border);
+  --color-accent-blue: var(--accent-blue);
+  --color-accent-blue-fg: var(--accent-blue-fg);
+  --color-accent-blue-bg: var(--accent-blue-bg);
+  --color-accent-blue-border: var(--accent-blue-border);
+  --color-accent-yellow: var(--accent-yellow);
+  --color-accent-yellow-fg: var(--accent-yellow-fg);
+  --color-accent-yellow-bg: var(--accent-yellow-bg);
+  --color-accent-yellow-border: var(--accent-yellow-border);
+  --color-accent-purple: var(--accent-purple);
+  --color-accent-purple-fg: var(--accent-purple-fg);
+  --color-accent-purple-bg: var(--accent-purple-bg);
+  --color-accent-purple-border: var(--accent-purple-border);
+  --color-accent-pink: var(--accent-pink);
+  --color-accent-pink-fg: var(--accent-pink-fg);
+  --color-accent-pink-bg: var(--accent-pink-bg);
+  --color-accent-pink-border: var(--accent-pink-border);
+  --color-terminal-bg: var(--terminal-bg);
+  --color-border: var(--border-color);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  line-height: 1.7;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444444;
+}
+
+/* Selection styling */
+::selection {
+  background: var(--accent-green);
+  color: var(--background);
+}
